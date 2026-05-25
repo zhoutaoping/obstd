@@ -1,0 +1,124 @@
+/* ============================================================
+   Obstd Plugin Styles
+   ============================================================ */
+
+.obstd-container {
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+/* Filter Bar */
+.obstd-filter-bar {
+	display: flex;
+	gap: 4px;
+	padding: 8px 12px;
+	border-bottom: 1px solid var(--background-modifier-border);
+	position: sticky;
+	top: 0;
+	background: var(--background-primary);
+	z-index: 1;
+}
+
+.obstd-filter-btn {
+	flex: 1;
+	padding: 6px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	background: var(--background-secondary);
+	color: var(--text-normal);
+	cursor: pointer;
+	font-size: 12px;
+	font-weight: 500;
+	transition: all 0.15s ease;
+}
+
+.obstd-filter-btn:hover {
+	background: var(--background-modifier-hover);
+}
+
+.obstd-filter-btn.is-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border-color: var(--interactive-accent);
+}
+
+/* Stats Bar */
+.obstd-stats {
+	padding: 6px 12px;
+	font-size: 11px;
+	color: var(--text-muted);
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* Todo List */
+.obstd-list {
+	flex: 1;
+	overflow-y: auto;
+	padding: 4px 0;
+}
+
+/* Empty State */
+.obstd-empty {
+	padding: 40px 20px;
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 13px;
+}
+
+/* Todo Item */
+.obstd-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	padding: 8px 12px;
+	border-bottom: 1px solid var(--background-modifier-border-focus);
+	transition: background 0.1s ease;
+}
+
+.obstd-item:hover {
+	background: var(--background-secondary);
+}
+
+.obstd-item.is-completed .obstd-item-text {
+	text-decoration: line-through;
+	color: var(--text-muted);
+}
+
+/* Checkbox */
+.obstd-checkbox {
+	margin: 0;
+	margin-top: 2px;
+	cursor: pointer;
+	flex-shrink: 0;
+}
+
+/* Todo Text */
+.obstd-item-text {
+	flex: 1;
+	font-size: 13px;
+	line-height: 1.4;
+	color: var(--text-normal);
+	word-break: break-word;
+}
+
+/* Source File Link */
+.obstd-item-source {
+	flex-shrink: 0;
+	font-size: 11px;
+	color: var(--text-accent);
+	cursor: pointer;
+	padding: 2px 6px;
+	border-radius: 4px;
+	background: var(--background-secondary-alt);
+	max-width: 120px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.obstd-item-source:hover {
+	background: var(--background-modifier-hover);
+	text-decoration: underline;
+}

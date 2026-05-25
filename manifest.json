@@ -1,0 +1,9 @@
+{
+	"id": "obstd",
+	"name": "Obstd",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Aggregate and display all todos from your vault in a sidebar panel. Filter by all, pending, or completed.",
+	"author": "Obstd",
+	"isDesktopOnly": false
+}
